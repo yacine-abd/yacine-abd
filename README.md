@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Yacine Abdelli 👋
 
-<!--
-**yacine-abd/yacine-abd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Web Developer | React Native Developer
 
-Here are some ideas to get you started:
+I build modern, responsive websites and mobile applications with a focus on clean design and user experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I Do
+
+- 🌐 Modern & responsive websites
+- ⚛️ React applications
+- 📱 React Native mobile apps
+- 🎨 Interactive UI & animations
+- 🔧 Website redesign & optimization
+
+## 🛠️ Technologies
+
+HTML • CSS • JavaScript • React • React Native • Expo • Git • GitHub
+
+## 📌 Featured Projects
+
+### 🌤️ Weather App
+A mobile weather application built with React Native and Expo.
+
+### 💻 Personal Portfolio
+My personal portfolio website showcasing my skills and projects.
+
+## 📫 Contact
+
+Feel free to reach out if you'd like to work together.## Hi there 👋
+
